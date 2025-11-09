@@ -4,26 +4,14 @@ import Header from './components/Header';
 import { useAuth } from './context/AuthContext';
 import LoginModal from './components/LoginModal';
 import SignupModal from './components/SignupModal';
-import AddTaskModal from './components/AddTaskModal';
-import OrganizerDashboard from './components/dashboards/OrganizerDashboard';
-import AttendeeDashboard from './components/dashboards/AttendeeDashboard';
-import VendorDashboard from './components/dashboards/VendorDashboard';
-import SponsorDashboard from './components/dashboards/SponsorDashboard';
-import * as notificationService from './services/notificationService';
+import AdminDashboard from './components/dashboards/AdminDashboard';
+import TeacherDashboard from './components/dashboards/TeacherDashboard';
+import StudentDashboard from './components/dashboards/StudentDashboard';
+import ParentDashboard from './components/dashboards/ParentDashboard';
 import ForgotPasswordModal from './components/ForgotPasswordModal';
 import ResetPasswordModal from './components/ResetPasswordModal';
 import LandingPage from './components/LandingPage';
 import { useTheme } from './context/ThemeContext';
-
-const teamMembers = [
-    "Alex Chen",
-    "Brenda Miles",
-    "Casey Lee",
-    "David Garcia",
-    "Fiona Kim",
-    "George Hill",
-    "Ivy Jones",
-];
 
 // Animated background component with subtle animations
 const AnimatedBackground = () => {
